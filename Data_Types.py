@@ -21,7 +21,7 @@ print(f'Required name is {Name} and your name is {name}.')
 print(type(Name))
 
 #<class 'bool'>
-print("Boolean datatype")
+print("4. Boolean datatype")
 is_number = True
 print(type(is_number))
 
